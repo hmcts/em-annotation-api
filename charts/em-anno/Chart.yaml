@@ -1,13 +1,13 @@
 apiVersion: v2
 name: em-anno
 home: https://github.com/hmcts/em-annotation-api
-version: 2.1.10
+version: 2.1.11
 description: Helm chart for the HMCTS EM Annotation API
 maintainers:
   - name: HMCTS EM Team
 dependencies:
   - name: java
-    version: 6.1.1
+    version: 6.1.2
     repository: 'oci://hmctsprod.azurecr.io/helm'
   - name: xui-webapp
     version: ~1.0.16
