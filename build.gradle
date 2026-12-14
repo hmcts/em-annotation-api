@@ -10,7 +10,7 @@ buildscript {
 plugins {
     id 'application'
     id 'io.spring.dependency-management' version '1.1.7'
-    id 'org.springframework.boot' version '4.1.2'
+    id 'org.springframework.boot' version '4.2.0'
     id 'uk.gov.hmcts.java' version '0.12.70'
     id 'org.owasp.dependencycheck' version '13.0.0'
     id 'com.github.ben-manes.versions' version '0.67.0'
@@ -20,7 +20,7 @@ plugins {
     id 'au.com.dius.pact' version '4.7.7'
     id 'info.solidsoft.pitest' version '1.19.0'
     id 'net.serenity-bdd.serenity-gradle-plugin' version '5.4.2'
-    id 'com.github.hmcts.rse-cft-lib' version '0.19.2545'
+    id 'com.github.hmcts.rse-cft-lib' version '0.19.2594'
     id 'org.flywaydb.flyway' version '13.13.0'
 }
 
@@ -49,7 +49,7 @@ application {
 }
 
 def versions = [
-        postgresql         : '42.7.14',
+        postgresql         : '42.7.15',
         springSecurity     : '7.2.0',
         jackson3           : '3.3.0',
         jacksonAnnotations : '2.23',
@@ -350,7 +350,7 @@ configurations {
 
 checkstyle {
     maxWarnings = 0
-    toolVersion = '14.4.0'
+    toolVersion = '14.5.0'
     reportsDir = layout.buildDirectory.file('reports/checkstyle').get().asFile
     // need to set configDir to rootDir otherwise submodule will use submodule/config/checkstyle
     getConfigDirectory().set(new File(rootDir, 'config/checkstyle'))
